@@ -11,3 +11,7 @@ From: https://news.ycombinator.com/item?id=14148176
 
 - http://www.graphics.stanford.edu/~niessner/thies2016face.html - face replacement
 - https://news.ycombinator.com/item?id=14182262 - voice replacement
+
+# AI
+
+- https://hackernoon.com/a-list-of-artificial-intelligence-tools-you-can-use-today-for-personal-use-1-3-7f1b60b6c94f
