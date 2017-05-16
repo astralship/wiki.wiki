@@ -25,3 +25,5 @@ https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_
 
 - http://coincap.io/#/coin/BTC
 - https://shapeshift.io
+- https://bravenewcoin.com/bitcoin#Trading-Pairs
+- https://www.coinigy.com/
