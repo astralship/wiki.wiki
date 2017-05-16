@@ -4,3 +4,17 @@
 - Humaniq (HMQ) released on Bittrex
 
 ![Humaniq](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/humaniq%20ICO%20trading.PNG)
+
+# SOLD OUT
+
+## Gnosis
+
+> sold out in under 15 minutes
+
+https://medium.com/@jakelanor/why-the-gnosis-ico-sold-out-in-15-minutes-7dd7c6b93e2e
+
+## Golem
+
+> Golem Crowdsale Sells Out in 18 Minutes
+
+https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_18_minutes/
