@@ -1,9 +1,13 @@
 # Our own
 
 * https://www.ethereum.org/token
+* https://www.ethereum.org/crowdsale
+* https://www.ethereum.org/dao
 * https://github.com/ethereum/EIPs/issues/20
 
 > And now you have your own crypto token! Tokens by themselves can be useful as value exchange on local communities, ways to keep track of worked hours or other loyalty programs. But can we make a currency have an intrinsic value by making it useful?
+
+> You can use, for instance, the tokens to represent a share in a company or you can use a central committee to vote on when to issue new coins to control inflation. You can also use them to raise money for a cause, via a crowdsale. What will you build next?
 
 # Lists
 
