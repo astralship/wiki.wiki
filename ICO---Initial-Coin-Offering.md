@@ -1,3 +1,5 @@
+# Lists
+
 - https://www.smithandcrown.com/icos/
 - https://medium.com/@ico_dna
 
@@ -18,3 +20,8 @@ https://medium.com/@jakelanor/why-the-gnosis-ico-sold-out-in-15-minutes-7dd7c6b9
 > Golem Crowdsale Sells Out in 18 Minutes
 
 https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_18_minutes/
+
+# Tools
+
+- http://coincap.io/#/coin/BTC
+- https://shapeshift.io
