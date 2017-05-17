@@ -39,3 +39,7 @@ https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_
 - https://bravenewcoin.com/bitcoin#Trading-Pairs
 - https://www.coinigy.com/
 - BIP39 wordlist seed phrase: https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md
+
+# Reading
+
+- https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
