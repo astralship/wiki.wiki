@@ -55,14 +55,25 @@ From: https://news.ycombinator.com/item?id=14148176
 - https://www.gwern.net/LSD%20microdosing
 - https://motherboard.vice.com/en_us/article/first-ever-lsd-microdosing-study-will-pit-the-human-brain-against-ai
 
+# War on drugs
+
+http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-war-blacks-hippie/ 
+
+> "You understand what I'm saying? We knew we couldn't make it illegal to be either against the war or black, but by getting the public to associate the hippies with marijuana and blacks with heroin. And then criminalizing both heavily, we could disrupt those communities," Ehrlichman said. "We could arrest their leaders. raid their homes, break up their meetings, and vilify them night after night on the evening news. Did we know we were lying about the drugs? Of course we did."
+
 # Startups
 
 - What I Wish I'd Known About Equity Before Joining a Unicorn: https://news.ycombinator.com/item?id=13426494
 - https://medium.com/@sparkszilla/all-the-public-startup-pitch-decks-in-one-place-7d3ddff33bdc#.6sb0dy6na
 
+# Hiring recruitment
+
+- https://relocateme.eu/blog/it-talent-support-in-relocation-to-the-uk/
 
 # Fun
 - Buddhist monk vs. hackerspace: https://news.ycombinator.com/item?id=13688004
+- What was your best passive income in 2016? https://news.ycombinator.com/item?id=13150785
+> Being a developer in a large corporation.
 
 # MISC Random Rants Uncategorised
 - https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
