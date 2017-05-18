@@ -14,6 +14,8 @@
 # TBR (to be registered)
 - minds.com
 - Future Thinkers
+- https://www.helpx.net/ 
+- BeWelcome, TrustRoots, HackerCouch, Hospitality Club
 
 # TODO
 - update logo in all profiles above
