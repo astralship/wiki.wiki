@@ -14,11 +14,14 @@
 - https://www.smithandcrown.com/icos/
 - https://medium.com/@ico_dna
 
-- Humaniq (HMQ) released on Bittrex
-
-![Humaniq](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/humaniq%20ICO%20trading.PNG)
 
 # Notable examples
+
+## Humaniq (HMQ) 
+
+Released on Bittrex: https://bittrex.com/Market/Index?MarketName=BTC-HMQ
+
+![Humaniq](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/humaniq%20ICO%20trading.PNG)
 
 ## Gnosis
 
