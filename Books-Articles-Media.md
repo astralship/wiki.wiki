@@ -27,8 +27,33 @@ From: https://news.ycombinator.com/item?id=14148176
 
 - Competitive Programmer's Handbook: https://cses.fi/book.html
 
+# Climate change
+
+- Shell about climate change in 1991: https://news.ycombinator.com/item?id=14287543
+- https://en.wikipedia.org/wiki/ExxonMobil_climate_change_controversy
+- hottest year on record (2016, 2015, 2014)
+- Aral Sea, Lake Chad
+- Syria, famine, migration to cities, unemployment, civil warfare, refugees
+- https://en.wikipedia.org/wiki/2003_European_heat_wave
+- https://www.bloomberg.com/news/articles/2017-04-19/was-that-climate-change-too-short-answer-yes
+- https://www.bloomberg.com/news/articles/2017-04-19/this-is-what-heat-does-to-us-and-the-economy
+- Undergound gas Syberia: https://news.ycombinator.com/item?id=13941923
+
+
 # Spirituality
 
 - http://www.abraham-hicks.com/lawofattractionsource/index.php
 - http://www.bentinhomassaro.com/
 - http://www.drunvalo.net/
+
+# Microdosing
+
+- Psychedelic Society: https://www.facebook.com/PsychedelicsUK/
+- BBC: http://www.bbc.co.uk/news/health-39516345
+- A Really Good Day: How Microdosing Made a Mega Difference in My Mood, My Marriage, and My Life - https://www.amazon.co.uk/dp/B01MCQ783Q/
+- Tim Ferriss: http://tim.blog/2015/03/21/james-fadiman/
+- https://www.gwern.net/LSD%20microdosing
+- https://motherboard.vice.com/en_us/article/first-ever-lsd-microdosing-study-will-pit-the-human-brain-against-ai
+
+# MISC
+- https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
