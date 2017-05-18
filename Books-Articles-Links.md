@@ -60,5 +60,11 @@ From: https://news.ycombinator.com/item?id=14148176
 - What I Wish I'd Known About Equity Before Joining a Unicorn: https://news.ycombinator.com/item?id=13426494
 - https://medium.com/@sparkszilla/all-the-public-startup-pitch-decks-in-one-place-7d3ddff33bdc#.6sb0dy6na
 
+
+# Fun
+- Buddhist monk vs. hackerspace: https://news.ycombinator.com/item?id=13688004
+
 # MISC Random Rants Uncategorised
 - https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
+- What are some good technology blogs to follow: https://news.ycombinator.com/item?id=13849430
+- Developers with kids, how do you skill up: https://news.ycombinator.com/item?id=13816627
