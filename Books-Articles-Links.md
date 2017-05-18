@@ -16,6 +16,7 @@ From: https://news.ycombinator.com/item?id=14148176
 # AI
 
 - https://hackernoon.com/a-list-of-artificial-intelligence-tools-you-can-use-today-for-personal-use-1-3-7f1b60b6c94f
+- Google IO - https://www.youtube.com/watch?v=Y2VF8tmLFHw - 01:50:00 - high school student learning from YouTube
 
 # Technology
 
