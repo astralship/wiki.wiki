@@ -18,7 +18,7 @@
 
 ![Humaniq](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/humaniq%20ICO%20trading.PNG)
 
-# SOLD OUT
+# Notable examples
 
 ## Gnosis
 
@@ -31,6 +31,14 @@ https://medium.com/@jakelanor/why-the-gnosis-ico-sold-out-in-15-minutes-7dd7c6b9
 > Golem Crowdsale Sells Out in 18 Minutes
 
 https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_18_minutes/
+
+## Matchpool
+
+Exit scam - diversification of ETH into BTC.
+
+## Blockchain capital
+
+https://tokenhub.com/#
 
 # Tools
 
