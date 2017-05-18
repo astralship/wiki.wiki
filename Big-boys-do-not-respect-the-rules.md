@@ -7,3 +7,8 @@
 * http://europa.eu/rapid/press-release_IP-17-1369_en.htm
 
 > The Commission has found that, contrary to Facebook's statements in the 2014 merger review process, the technical possibility of automatically matching Facebook and WhatsApp users' identities already existed in 2014, and that Facebook staff were aware of such a possibility.
+
+# Trading
+https://en.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Kerviel
+
+> While awaiting a ruling on his legal appeal and still protesting SocGen's stance in his case, Kerviel met with Pope Francis in Rome and undertook a pilgrimage from Rome to Paris against the "tyranny of the markets"
