@@ -25,6 +25,7 @@ From: https://news.ycombinator.com/item?id=14148176
 
 > Not funny but sort of relevant. Here in Ireland we just had an air disaster - an air sea rescue helicopter crashed into an island off the west coast and all aboard were killed. The accident investigation has determined that the island was not registered on the aircraft's mapping system.
 
+- Competitive Programmer's Handbook: https://cses.fi/book.html
 
 # Spirituality
 
