@@ -1,10 +1,11 @@
-# Marketing
+# Business Sales Marketing
 
 From: https://news.ycombinator.com/item?id=14148176
 
 - https://www.amazon.com/Traction-Startup-Achieve-Explosive-Customer-ebook/dp/B00TY3ZOMS/
 - https://www.amazon.com/dp/B01F4DYY1I
 - https://www.amazon.com/dp/B000FA5TTM
+- https://www.amazon.com/Great-Game-Business-Expanded-Updated/dp/0385348339/
 
 
 # Research
