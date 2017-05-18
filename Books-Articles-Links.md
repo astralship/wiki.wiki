@@ -6,6 +6,9 @@ From: https://news.ycombinator.com/item?id=14148176
 - https://www.amazon.com/dp/B01F4DYY1I
 - https://www.amazon.com/dp/B000FA5TTM
 - https://www.amazon.com/Great-Game-Business-Expanded-Updated/dp/0385348339/
+- immutable law of marketing
+- richest man in babylon
+- https://www.amazon.com/Creature-Jekyll-Island-Federal-Reserve/dp/0912986212
 
 
 # Research
