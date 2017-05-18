@@ -55,5 +55,10 @@ From: https://news.ycombinator.com/item?id=14148176
 - https://www.gwern.net/LSD%20microdosing
 - https://motherboard.vice.com/en_us/article/first-ever-lsd-microdosing-study-will-pit-the-human-brain-against-ai
 
-# MISC
+# Startups
+
+- What I Wish I'd Known About Equity Before Joining a Unicorn: https://news.ycombinator.com/item?id=13426494
+- https://medium.com/@sparkszilla/all-the-public-startup-pitch-decks-in-one-place-7d3ddff33bdc#.6sb0dy6na
+
+# MISC Random Rants Uncategorised
 - https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
