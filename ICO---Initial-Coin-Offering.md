@@ -1,5 +1,9 @@
 # Our own
 
+### Bitcoin Talk
+* https://bitcointalk.org/index.php?topic=1924463.0
+
+### Ethereum
 * https://www.ethereum.org/token
 * https://www.ethereum.org/crowdsale
 * https://www.ethereum.org/dao
