@@ -1,3 +1,5 @@
+![astralship snowdonia](http://astralship.org/media/astralship-1.jpg)
+
 # Kickstarter or ICO?
 
 We are getting ready for [kickstarter](https://astralship.org/kickstarter).
@@ -5,8 +7,6 @@ We are getting ready for [kickstarter](https://astralship.org/kickstarter).
 We are considering ICO as a viable alternative - see [jobs](https://astralship.org/jobs) and [membership](https://astralship.org/membership) - innovative people in the crypto space are our target audience...
 
 Evaluating all the options now.
-
-![astralship snowdonia](http://astralship.org/media/astralship-1.jpg)
 
 ![astralship VR](http://astralship.org/media/astralship-2.jpg)
 
