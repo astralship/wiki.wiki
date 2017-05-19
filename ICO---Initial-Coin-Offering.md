@@ -78,3 +78,4 @@ https://tokenhub.com/#
 # Reading
 
 - https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
+- https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
