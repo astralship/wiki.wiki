@@ -1,8 +1,6 @@
-# Getting started
+# https://astralship.org
 
-### https://astralship.org
-
-### What would you say about [ICO](https://github.com/astralship/wiki/wiki/ICO---Initial-Coin-Offering)?
+## What would you say about [ICO](https://github.com/astralship/wiki/wiki/ICO---Initial-Coin-Offering)?
 
 ![astralship ICO](http://astralship.org/media/blockchain.jpg)
 
