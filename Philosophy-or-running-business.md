@@ -6,6 +6,8 @@
 
 > CEO Howard Schultz declared that, notwithstanding his plans to hire refugees and open stores in poor neighborhoods, the company’s commitment to shareholder value remained “absolute.”
 
+> Public-market B Corps are rare because investors hate them. As part of the certification, a company must reject the shareholder valuation model and, eventually, reincorporate as a “public-benefit corporation.”
+
 # Kickstarter
 
 Public Benefit Corporation
