@@ -18,7 +18,7 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 ![astralship VR](http://astralship.org/media/astralship-2.jpg)
 
-# ICO
+# Research
 
 ### Bitcoin Talk
 * My question: https://bitcointalk.org/index.php?topic=1924463.0
@@ -34,33 +34,33 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 > You can use, for instance, the tokens to represent a share in a company or you can use a central committee to vote on when to issue new coins to control inflation. You can also use them to raise money for a cause, via a crowdsale. What will you build next?
 
-# Lists
+### Lists
 
 - https://www.smithandcrown.com/icos/
 - https://medium.com/@ico_dna
 
 
-# Recent, notable examples
+### Recent, notable examples
 
-## Humaniq (HMQ) 
+#### Humaniq (HMQ) 
 
 Released on Bittrex: https://bittrex.com/Market/Index?MarketName=BTC-HMQ
 
 ![Humaniq](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/humaniq%20ICO%20trading.PNG)
 
-## Gnosis
+#### Gnosis
 
 > sold out in under 15 minutes
 
 https://medium.com/@jakelanor/why-the-gnosis-ico-sold-out-in-15-minutes-7dd7c6b93e2e
 
-## Golem
+#### Golem
 
 > Golem Crowdsale Sells Out in 18 Minutes
 
 https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_18_minutes/
 
-## Aragon
+#### Aragon
 
 - https://www.cryptocoinsnews.com/ethereum-based-aragon-raises-25-million-15-minutes-record-ico/
 
@@ -69,32 +69,32 @@ https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_
 ![Aragon](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/BTC%20ANT%20-%20Bittrex%20Aragon.png)
 
 
-## aeternity 
+#### aeternity 
 
 - https://wallet.aeternity.com/
 
-## Matchpool
+#### Matchpool
 
 Exit scam - diversification of ETH into BTC.
 
-## Blockchain capital
+#### Blockchain capital
 
 https://tokenhub.com/#
 
-# Existing platforms
+## Existing platforms
 - https://tokenmarket.net/ico-professional-services
 - https://alpha.wings.ai
 - colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
 - https://wavesplatform.com/
 
-# Various tools (not only ICO)
+## Various tools (not only ICO)
 - http://coincap.io/#/coin/BTC
 - https://shapeshift.io
 - https://bravenewcoin.com/bitcoin#Trading-Pairs
 - https://www.coinigy.com/
 - BIP39 wordlist seed phrase: https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md
 
-# Reading
+## Reading
 
 - https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
 - https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
