@@ -39,6 +39,16 @@ https://medium.com/@jakelanor/why-the-gnosis-ico-sold-out-in-15-minutes-7dd7c6b9
 
 https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_18_minutes/
 
+## Aragon
+
+- https://www.cryptocoinsnews.com/ethereum-based-aragon-raises-25-million-15-minutes-record-ico/
+
+> Ethereum-Based Aragon Raises $25 Million Under 15 Minutes in Record ICO
+
+## aeternity 
+
+- https://wallet.aeternity.com/
+
 ## Matchpool
 
 Exit scam - diversification of ETH into BTC.
