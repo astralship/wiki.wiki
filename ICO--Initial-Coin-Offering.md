@@ -1,6 +1,10 @@
-**TLDR:** we are getting ready for [kickstarter](https://astralship.org/kickstarter)ICO - see [jobs](https://astralship.org/jobs) and [membership](https://astralship.org/membership) - we are revolutionising the model of living and working together - **#COLIVING #COWORKING #COMMUNITY** - innovative people in the crypto space are our target audience... Evaluating all the options now.
+We are getting ready for [kickstarter](https://astralship.org/kickstarter).
 
-# Our own ICO
+We are considering ICO as a viable alternative - see [jobs](https://astralship.org/jobs) and [membership](https://astralship.org/membership) - innovative people in the crypto space are our target audience...
+
+Evaluating all the options now.
+
+# ICO
 
 ### Bitcoin Talk
 * My question: https://bitcointalk.org/index.php?topic=1924463.0
