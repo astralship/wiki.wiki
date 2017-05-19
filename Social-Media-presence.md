@@ -10,6 +10,7 @@
 - https://www.workaway.info/316345227172-en.html
 - https://www.couchsurfing.com/people/quantum.leaf
 - https://www.coeo.cc
+- colony.io - https://twitter.com/liamkurmos/status/857303414765735941
 
 # TBR (to be registered)
 - minds.com
