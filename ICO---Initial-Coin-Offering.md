@@ -44,7 +44,9 @@ https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_
 
 - https://www.cryptocoinsnews.com/ethereum-based-aragon-raises-25-million-15-minutes-record-ico/
 
-> Ethereum-Based Aragon Raises $25 Million Under 15 Minutes in Record ICO
+> Ethereum-Based Aragon Raises $25 Million Under 15 Minutes in Record ICO!
+
+[](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/BTC%20ANT%20-%20Bittrex%20Aragon.png)
 
 ## aeternity 
 
