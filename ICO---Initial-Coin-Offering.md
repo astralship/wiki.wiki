@@ -1,4 +1,6 @@
-# Our own
+**TLDR:** we are getting ready for [kickstarter](https://astralship.org/kickstarter)ICO - see [jobs](https://astralship.org/jobs) and [membership](https://astralship.org/membership) - we are revolutionising the model of living and working together - **#COLIVING #COWORKING #COMMUNITY** - innovative people in the crypto space are our target audience... Evaluating all the options now.
+
+# Our own ICO
 
 ### Bitcoin Talk
 * My question: https://bitcointalk.org/index.php?topic=1924463.0
@@ -20,7 +22,7 @@
 - https://medium.com/@ico_dna
 
 
-# Notable examples
+# Recent, notable examples
 
 ## Humaniq (HMQ) 
 
