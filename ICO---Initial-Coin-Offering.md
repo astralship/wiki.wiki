@@ -8,9 +8,6 @@ We are considering ICO as a viable alternative - see [jobs](https://astralship.o
 
 Evaluating all the options now.
 
-![astralship VR](http://astralship.org/media/astralship-2.jpg)
-
-
 # Where the money goes?
 
 We own a historical chapel from 1838 that requires capital for refurbishment - see also [stay](https://astralship.org/stay) and [refurbishment](https://astralship.org/refurbishment) - we can get there in stages _(bit by bit)_ or we could raise enough money and use the surplus capital to acquire more real-estate and replicate the model.
@@ -18,6 +15,8 @@ We own a historical chapel from 1838 that requires capital for refurbishment - s
 Contrary to other crypto projects, the capital is invested in tangible real-estate, something that will preserve long-lasting value. 
 
 _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
+
+![astralship VR](http://astralship.org/media/astralship-2.jpg)
 
 # ICO
 
