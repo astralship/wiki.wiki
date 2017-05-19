@@ -14,7 +14,3 @@
 # Kickstarter
 
 Public Benefit Corporation
-
-# Google
-
-To organise knowledge.
