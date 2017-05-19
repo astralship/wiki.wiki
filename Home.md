@@ -2,6 +2,10 @@
 
 ### https://astralship.org
 
+### What would you say about [ICO](https://github.com/astralship/wiki/wiki/ICO---Initial-Coin-Offering)?
+
+![astralship ICO](http://astralship.org/media/blockchain.jpg)
+
 ## Website:
 - code: https://github.com/astralship/astralship.github.io
 - issues: https://github.com/astralship/astralship.github.io/issues
