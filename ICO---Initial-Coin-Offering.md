@@ -67,8 +67,13 @@ Exit scam - diversification of ETH into BTC.
 
 https://tokenhub.com/#
 
-# Tools
+# Existing platforms
 - https://tokenmarket.net/ico-professional-services
+- https://alpha.wings.ai
+- colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
+- https://wavesplatform.com/
+
+# Various tools (not only ICO)
 - http://coincap.io/#/coin/BTC
 - https://shapeshift.io
 - https://bravenewcoin.com/bitcoin#Trading-Pairs
