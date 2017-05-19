@@ -1,3 +1,6 @@
+- https://en.wikipedia.org/wiki/Triple_bottom_line
+- https://en.wikipedia.org/wiki/Fourth_Bottom_Line
+
 # Etsy
 
 - https://www.bloomberg.com/news/features/2017-05-18/the-barbarians-are-at-etsy-s-hand-hewn-responsibly-sourced-gates
