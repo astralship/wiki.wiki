@@ -34,7 +34,7 @@ Might be easier to establish strong presence if we are there early...
 - https://www.patreon.com/astralship
 - https://www.workaway.info/316345227172-en.html
 - https://www.couchsurfing.com/people/quantum.leaf
-- https://www.coeo.cc
+- https://www.coeo.cc/profile/33789/
 - colony.io beta - https://twitter.com/liamkurmos/status/857303414765735941
 
 # TODO
