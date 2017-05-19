@@ -1,3 +1,5 @@
+# Kickstarter or ICO?
+
 We are getting ready for [kickstarter](https://astralship.org/kickstarter).
 
 We are considering ICO as a viable alternative - see [jobs](https://astralship.org/jobs) and [membership](https://astralship.org/membership) - innovative people in the crypto space are our target audience...
