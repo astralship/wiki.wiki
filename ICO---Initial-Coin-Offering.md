@@ -6,6 +6,11 @@ We are considering ICO as a viable alternative - see [jobs](https://astralship.o
 
 Evaluating all the options now.
 
+![astralship snowdonia](http://astralship.org/media/astralship-1.jpg)
+
+![astralship VR](http://astralship.org/media/astralship-2.jpg)
+
+
 # Where the money goes?
 
 We own a historical chapel from 1838 that requires capital for refurbishment - see also [stay](https://astralship.org/stay) and [refurbishment](https://astralship.org/refurbishment) - we can get there in stages _(bit by bit)_ or we could raise enough money and use the surplus capital to acquire more real-estate and replicate the model.
