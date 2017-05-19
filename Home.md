@@ -39,5 +39,6 @@ Might be easier to establish strong presence if we are there early...
   - Future Thinkers
   - https://www.helpx.net/ 
   - BeWelcome, TrustRoots, HackerCouch, Hospitality Club
+  - http://noomap.info/
 - update logo in all niche profiles
 - linkedin redo: https://www.linkedin.com/company/astral-dynamics-cyf
