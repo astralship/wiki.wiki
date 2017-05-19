@@ -1,7 +1,8 @@
 # Our own
 
 ### Bitcoin Talk
-* https://bitcointalk.org/index.php?topic=1924463.0
+* My question: https://bitcointalk.org/index.php?topic=1924463.0
+* Do your own research: https://bitcointalk.org/index.php?topic=1923939.msg19087583#msg19087583 _(great post)_
 
 ### Ethereum
 * https://www.ethereum.org/token
