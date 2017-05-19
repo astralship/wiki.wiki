@@ -1,12 +1,13 @@
 # Getting started
 
+### https://astralship.org
+
 ## Website:
-- link: https://astralship.org
 - code: https://github.com/astralship/astralship.github.io
 - issues: https://github.com/astralship/astralship.github.io/issues
 
 ## Membership platform:
-- link: https://astralship-9217c.firebaseapp.com/
+- alpha: https://astralship-9217c.firebaseapp.com/
 - code: https://github.com/astralship/membership-platform
 - issues: https://github.com/astralship/membership-platform/issues
 
