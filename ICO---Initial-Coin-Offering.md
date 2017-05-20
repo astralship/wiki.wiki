@@ -99,6 +99,7 @@ https://tokenhub.com/#
 - https://bravenewcoin.com/bitcoin#Trading-Pairs
 - https://www.coinigy.com/
 - BIP39 wordlist seed phrase: https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md
+- https://github.com/bokkypoobah/TokenTrader - token exchange on ethereum
 
 
 ## Reading
