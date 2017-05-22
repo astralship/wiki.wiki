@@ -16,3 +16,11 @@
 - https://www.bloomberg.com/view/articles/2014-07-14/citigroup-mortgage-trader-sent-a-7-billion-e-mail
 
 - http://www.cbsnews.com/news/enrons-smoking-gun-memos/
+
+# Government and students loan
+
+- https://news.ycombinator.com/item?id=14380157 
+- https://www.bloomberg.com/news/articles/2017-05-19/americans-are-paying-38-to-collect-1-of-student-debt
+
+> I don't see how anyone wins from this system other than the collection industry
+
