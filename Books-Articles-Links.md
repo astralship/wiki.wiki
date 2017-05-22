@@ -74,6 +74,10 @@ http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-wa
 
 - https://relocateme.eu/blog/it-talent-support-in-relocation-to-the-uk/
 
+# Flow Productivity
+
+- https://news.ycombinator.com/item?id=14386394 - How do I switch from being a passive consumer to an active producer?
+
 # Fun
 - Buddhist monk vs. hackerspace: https://news.ycombinator.com/item?id=13688004
 - What was your best passive income in 2016? https://news.ycombinator.com/item?id=13150785
