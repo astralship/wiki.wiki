@@ -87,6 +87,7 @@ https://tokenhub.com/#
   - https://cointelegraph.com/quiz/waves
 - iconomi
   - https://medium.com/iconominet/introducing-cofound-it-the-future-of-icos-14bc1859393d
+  - https://cofound.it/en/ - crowdsaling own platform...
 - colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
   - seems too early, limited in the functionality, generally promising, like the concept
  
