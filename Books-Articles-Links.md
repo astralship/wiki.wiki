@@ -87,3 +87,4 @@ http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-wa
 - https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
 - What are some good technology blogs to follow: https://news.ycombinator.com/item?id=13849430
 - Developers with kids, how do you skill up: https://news.ycombinator.com/item?id=13816627
+- Moving from IT to something unrelated: https://news.ycombinator.com/item?id=14390426
