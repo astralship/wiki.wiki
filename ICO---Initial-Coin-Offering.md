@@ -83,9 +83,13 @@ https://tokenhub.com/#
 
 ### Existing platforms
 - https://alpha.wings.ai
-- colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
 - https://wavesplatform.com/
-
+  - https://cointelegraph.com/quiz/waves
+- iconomi
+  - https://medium.com/iconominet/introducing-cofound-it-the-future-of-icos-14bc1859393d
+- colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
+  - seems too early, limited in the functionality, generally promising, like the concept
+ 
 ### Potential partners
 - https://tokenmarket.net/ico-professional-services
 - https://argongroup.com/
