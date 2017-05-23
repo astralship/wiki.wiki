@@ -123,6 +123,10 @@ Going to the moon.
 
 - https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
 - https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
+- https://blockgeeks.com/how-not-to-be-scammed-by-a-initial-coin-offering/
+
+> Waves Platform. Despite accumulating nearly twenty million USD during the ICO there’s still no such thing as Waves Platform
+
 - https://www.facebook.com/bretawarshawsky/posts/10212677606444847
 
 > In other words, you are the early adopters, the investors, who will own these coins when people buy your products and services with them. You are intending that 1K of your products and services and together, as a community, we will all be able to create a Coin that becomes the currency of a Gift Civilization. We will create a currency that continues to rise in value and a currency that reflects our values, intentions and visions for the world.
