@@ -107,6 +107,11 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - https://coinomi.com/
 - https://jaxx.io/
 
+## Youtube channels
+- WorldCryptoNetwork
+- ToneVays
+- https://www.youtube.com/channel/UC4gOL3aNl67bIU7U9QVrYJw
+
 ## Reading
 
 - https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
