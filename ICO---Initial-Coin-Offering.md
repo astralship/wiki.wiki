@@ -22,6 +22,11 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 ### Bitcoin Talk
 * My question: https://bitcointalk.org/index.php?topic=1924463.0
+* Which country: https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
+  * Bitnation
+  * Liberland
+  * E-Estonia
+  * Hong Kong / Singapore *(stable financial system)*
 * Do your own research: https://bitcointalk.org/index.php?topic=1923939.msg19087583#msg19087583 _(great post)_
 
 ### Ethereum
