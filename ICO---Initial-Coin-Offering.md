@@ -102,6 +102,7 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 - https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
 - https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
+- https://blog.wings.ai/a-gnosis-dutch-auction-for-all-in-the-wings-smart-contract-library-92b7b698fa9a
 - https://blockgeeks.com/how-not-to-be-scammed-by-a-initial-coin-offering/
 
 > Waves Platform. Despite accumulating nearly twenty million USD during the ICO there’s still no such thing as Waves Platform
