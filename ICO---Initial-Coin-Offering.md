@@ -80,6 +80,14 @@ https://tokenhub.com/#
 
 https://www.smithandcrown.com/melonport-token-sale/
 
+#### Brave attention token
+
+https://basicattentiontoken.org/
+
+#### Bancor
+
+Going to the moon.
+
 ### Existing platforms
 - https://alpha.wings.ai
 - https://wavesplatform.com/
