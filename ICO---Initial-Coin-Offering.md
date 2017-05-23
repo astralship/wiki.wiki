@@ -47,51 +47,29 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 ### Recent, notable examples
 
-#### Humaniq (HMQ) 
-
-Released on Bittrex: https://bittrex.com/Market/Index?MarketName=BTC-HMQ
+**Humaniq (HMQ)** - released on Bittrex - https://bittrex.com/Market/Index?MarketName=BTC-HMQ
 
 ![Humaniq](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/humaniq%20ICO%20trading.PNG)
 
-#### Gnosis
+**Gnosis** - sold out in under 15 minutes - https://medium.com/@jakelanor/why-the-gnosis-ico-sold-out-in-15-minutes-7dd7c6b93e2e
 
-> sold out in under 15 minutes
+**Golem** - Golem Crowdsale Sells Out in 18 Minutes - https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_18_minutes/
 
-https://medium.com/@jakelanor/why-the-gnosis-ico-sold-out-in-15-minutes-7dd7c6b93e2e
-
-#### Golem
-
-> Golem Crowdsale Sells Out in 18 Minutes
-
-https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_18_minutes/
-
-#### Aragon
-
-- https://www.cryptocoinsnews.com/ethereum-based-aragon-raises-25-million-15-minutes-record-ico/
-
-> Ethereum-Based Aragon Raises $25 Million Under 15 Minutes in Record ICO!
+**Aragon** - https://www.cryptocoinsnews.com/ethereum-based-aragon-raises-25-million-15-minutes-record-ico/ - Ethereum-Based Aragon Raises $25 Million Under 15 Minutes in Record ICO!
 
 ![Aragon](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/BTC%20ANT%20-%20Bittrex%20Aragon.png)
 
-#### Matchpool
+**Matchpool** - "Exit scam" - diversification of ETH into BTC.
 
-Exit scam - diversification of ETH into BTC.
+**Blockchain capital** - https://tokenhub.com/#
 
-#### Blockchain capital
+**Melonport** - https://www.smithandcrown.com/melonport-token-sale/
 
-https://tokenhub.com/#
+**Brave attention token** - https://basicattentiontoken.org/
 
-#### Melonport
+**Bancor** - Going to the moon.
 
-https://www.smithandcrown.com/melonport-token-sale/
-
-#### Brave attention token
-
-https://basicattentiontoken.org/
-
-#### Bancor
-
-Going to the moon.
+**https://chronobank.io/**
 
 ### Existing platforms
 - https://alpha.wings.ai
@@ -109,6 +87,7 @@ Going to the moon.
 - https://www.bitcoinsuisse.ch/
 - https://coinfund.io/
 - https://www.cryptodex.io/
+- http://icopromo.com/
 
 ### Various tools (not only ICO)
 - http://coincap.io/#/coin/BTC
