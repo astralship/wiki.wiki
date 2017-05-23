@@ -20,6 +20,9 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 # Research
 
+* Multi-sig wallet: https://blog.gnosis.pm/release-of-new-multisig-wallet-59b6811f7edc
+* Cold storage
+
 ### Bitcoin Talk
 * My question: https://bitcointalk.org/index.php?topic=1924463.0
 * Which country: https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
@@ -88,6 +91,9 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - https://coinfund.io/
 - https://www.cryptodex.io/
 - http://icopromo.com/
+- http://www.coinfabrik.com/
+- https://github.com/weifund
+> A decentralized, open-source, crowdfunding platform built on Ethereum.
 
 ### Various tools (not only ICO)
 - http://coincap.io/#/coin/BTC
