@@ -72,6 +72,7 @@ https://www.reddit.com/r/ethtrader/comments/5cf2zm/golem_crowdsale_sells_out_in_
 #### aeternity 
 
 - https://wallet.aeternity.com/
+- https://medium.com/@ico_dna/taking-your-money-to-%C3%A6ternity-c71ff94e73e0
 
 #### Matchpool
 
@@ -80,6 +81,10 @@ Exit scam - diversification of ETH into BTC.
 #### Blockchain capital
 
 https://tokenhub.com/#
+
+#### Melonport
+
+https://www.smithandcrown.com/melonport-token-sale/
 
 ### Existing platforms
 - https://alpha.wings.ai
