@@ -121,3 +121,9 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - http://www.economist.com/news/finance-and-economics/21721425-it-may-also-spawn-valuable-innovations-market-initial-coin-offerings
 
 > The market in Initial Coin Offerings risks becoming a bubble
+
+- World Crypto Network: https://youtu.be/AGQ-FYCQqMc?t=17m30s
+
+> The ICO thing obviously is going to ridiculous point now
+
+*REALITY CHECK* - we observe it clearly - we were getting ready for [kickstarter](https://astralship.org/kickstarter) since January - it's the energy surrounding the space that tell us to ride the wave...
