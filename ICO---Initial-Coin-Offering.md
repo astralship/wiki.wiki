@@ -21,6 +21,7 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 # Research
 
 * Multi-sig wallet: https://blog.gnosis.pm/release-of-new-multisig-wallet-59b6811f7edc
+  - Very well thought of: https://github.com/aragon/multisigs/blob/master/community.md
 * Cold storage
 
 ### Bitcoin Talk
