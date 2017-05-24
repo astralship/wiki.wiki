@@ -87,7 +87,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
   - seems too early, limited in the functionality, generally promising, like the concept
 - https://aragon.one/
   - https://alpha.aragon.one
-
+  - https://blog.aragon.one/the-aragon-token-sale-the-numbers-12d03c8b97d3
+  - https://medium.com/blockchannel/a-look-at-the-aragon-ico-investment-distribution-a78f601229d8
  
 ### Potential partners
 - https://tokenmarket.net/ico-professional-services
