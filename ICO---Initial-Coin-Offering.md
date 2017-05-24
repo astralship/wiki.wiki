@@ -130,6 +130,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 > The market in Initial Coin Offerings risks becoming a bubble
 
+- https://blockgeeks.com/guides/what-is-an-initial-coin-offering/ - more great links at the bottom
+
 - World Crypto Network: https://youtu.be/AGQ-FYCQqMc?t=17m30s
 
 > The ICO thing obviously is going to ridiculous point now
