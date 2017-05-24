@@ -89,6 +89,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
   - https://alpha.aragon.one
   - https://blog.aragon.one/the-aragon-token-sale-the-numbers-12d03c8b97d3
   - https://medium.com/blockchannel/a-look-at-the-aragon-ico-investment-distribution-a78f601229d8
+  - https://blog.aragon.one/aragon-network-token-sale-terms-8998f63a3429 - worrying about raising too much:
+  > But since we don’t want another The DAO scenario to happen, a security cap is a must.
  
 ### Potential partners
 - https://tokenmarket.net/ico-professional-services
