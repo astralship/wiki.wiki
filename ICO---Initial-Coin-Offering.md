@@ -46,6 +46,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 - https://www.smithandcrown.com/icos/
 - https://medium.com/@ico_dna
+- https://cyber.fund/radar
+- https://ico-list.com/
 
 
 ### Recent, notable examples
@@ -83,6 +85,9 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
   - https://cofound.it/en/ - crowdsaling own platform...
 - colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
   - seems too early, limited in the functionality, generally promising, like the concept
+- https://aragon.one/
+  - https://alpha.aragon.one
+
  
 ### Potential partners
 - https://tokenmarket.net/ico-professional-services
@@ -137,3 +142,6 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 > The ICO thing obviously is going to ridiculous point now
 
 *REALITY CHECK* - we observe it clearly - we were getting ready for [kickstarter](https://astralship.org/kickstarter) since January - it's the energy surrounding the space that tell us to ride the wave...
+
+- BitcoinTalk forum, Reddit
+  - https://www.reddit.com/r/icocrypto/
