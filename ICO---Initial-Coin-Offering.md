@@ -53,6 +53,7 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - https://icomagazine.com/
 - https://icotracker.net/
 - https://icorating.com/
+- https://www.icocountdown.com/
 
 ### Recent, notable examples
 
