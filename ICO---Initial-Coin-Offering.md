@@ -49,7 +49,10 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - https://medium.com/@ico_dna
 - https://cyber.fund/radar
 - https://ico-list.com/
-
+- https://www.icoalert.com/
+- https://icomagazine.com/
+- https://icotracker.net/
+- https://icorating.com/
 
 ### Recent, notable examples
 
@@ -71,7 +74,7 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 **Melonport** - https://www.smithandcrown.com/melonport-token-sale/
 
-**Brave attention token** - https://basicattentiontoken.org/
+**Basic attention token** - https://basicattentiontoken.org/ (Brave browser)
 
 **Bancor** - Going to the moon.
 
