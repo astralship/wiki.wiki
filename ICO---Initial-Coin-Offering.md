@@ -155,6 +155,10 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 > The ICO thing obviously is going to ridiculous point now
 
+- https://youtu.be/wwht2ExwNRE?t=20m33s
+
+> Everyone is creating their ICO
+
 *REALITY CHECK* - we observe it clearly - we were getting ready for [kickstarter](https://astralship.org/kickstarter) since January - it's the energy surrounding the space that tell us to ride the wave...
 
 - BitcoinTalk forum, Reddit
