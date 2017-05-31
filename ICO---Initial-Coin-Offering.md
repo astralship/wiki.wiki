@@ -163,3 +163,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 - BitcoinTalk forum, Reddit
   - https://www.reddit.com/r/icocrypto/
+
+
+# Smart Contract for ICO
+
+- https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
