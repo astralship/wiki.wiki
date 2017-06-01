@@ -164,6 +164,12 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - BitcoinTalk forum, Reddit
   - https://www.reddit.com/r/icocrypto/
 
+- https://www.bloomberg.com/view/articles/2017-06-01/this-blockchain-bubble-might-be-a-good-thing
+
+> This crowdfunding model is similar to Kickstarter, with the added benefit of immediate liquidity and global access. Andreessen-Horowitz partner Balaji Srinivasan calls token sales “Kickstarter on Steroids.” Given all the recent hype, they look more like Kickstarter on crack.
+
+> Beyond gambling and speculation, there aren’t many popular uses for digital currency right now. A recent token offering called PonzICO promises to apply the proceeds towards buying the founder a Tesla. Token holders get nothing more than the right to vote on the color of the car, and somehow even that project collected nearly $3,000.
+
 
 # Smart Contract for ICO
 
