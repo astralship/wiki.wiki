@@ -172,6 +172,10 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 > Beyond gambling and speculation, there aren’t many popular uses for digital currency right now. A recent token offering called PonzICO promises to apply the proceeds towards buying the founder a Tesla. Token holders get nothing more than the right to vote on the color of the car, and somehow even that project collected nearly $3,000.
 
+- https://hackernoon.com/dear-sec-icos-tokens-are-killing-innovation-2f8d287f88c3
+
+> There are no regulations, constraints, or pretense of investor guarantees on ICO offerings
+
 
 # Smart Contract for ICO
 
