@@ -59,6 +59,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 ### Recent, notable examples
 
+**Brave** - http://www.coindesk.com/35-million-30-seconds-token-sale-internet-browser-brave-sells/ 
+
 **Humaniq (HMQ)** - released on Bittrex - https://bittrex.com/Market/Index?MarketName=BTC-HMQ
 
 ![Humaniq](https://raw.githubusercontent.com/astralship/astralship.github.io/master/files/humaniq%20ICO%20trading.PNG)
