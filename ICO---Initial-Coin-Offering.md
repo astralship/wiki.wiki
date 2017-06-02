@@ -109,6 +109,7 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - https://www.cryptodex.io/
 - http://icopromo.com/
 - http://www.coinfabrik.com/
+- http://ico.cointelegraph.com/
 - https://github.com/weifund
 > A decentralized, open-source, crowdfunding platform built on Ethereum.
 
