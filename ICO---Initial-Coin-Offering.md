@@ -80,6 +80,9 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 **Melonport** - https://www.smithandcrown.com/melonport-token-sale/
 
 **Basic attention token** - https://basicattentiontoken.org/ (Brave browser)
+- https://www.reddit.com/r/ethtrader/comments/6efsc8/bat_ico_whalesale_completely_against_the_ethos_of/
+- https://www.reddit.com/r/ethtrader/comments/6efchr/bat_crowdsale_over_in_a_single_block_a_handful_of/
+- I should have at least tried: https://twitter.com/stefek99/status/870678368336830465
 
 **Bancor** - Going to the moon.
 
