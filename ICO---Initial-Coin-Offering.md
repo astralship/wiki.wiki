@@ -14,13 +14,18 @@ _(it is possible that content of this wiki - complete, uncensored, transparent b
 
 # Where the money goes?
 
-We own a historical chapel from 1838 that requires capital for refurbishment - see also [stay](https://astralship.org/stay) and [refurbishment](https://astralship.org/refurbishment) - we can get there in stages _(bit by bit)_ or we could raise enough money and use the surplus capital to acquire more real-estate and replicate the model.
+1. We own a historical chapel from 1838 that requires capital for refurbishment - see also [stay](https://astralship.org/stay) and [refurbishment](https://astralship.org/refurbishment) - we can get there in stages _(bit by bit)_ or we could raise enough money and use the surplus capital to acquire more real-estate and replicate the model.
 
-We own another chapel - http://www.dailypost.co.uk/news/north-wales-news/historic-caernarfon-chapel-sells-auction-6953093 - that also requires substantial investment.
+2. We own another chapel - http://www.dailypost.co.uk/news/north-wales-news/historic-caernarfon-chapel-sells-auction-6953093 - that also requires substantial investment.
 
-We are thinking about acquiring another large building - very affordable price - not linking to avoid conflict of interest.
+3. We are thinking about acquiring another large building - very affordable price - not linking to avoid conflict of interest.
 
-Earlier this year we tried to raise funds to purchase an island - http://seafort.us/ - SOLD OUT - depending on the level of funding we will purchase island in Panama instead - https://www.nomadbase.world/ 
+4. `Offers in Excess of £150,000` - http://www.rightmove.co.uk/property-for-sale/property-58079374.html
+![Imgur](http://i.imgur.com/60IM0lR.png)
+
+Earlier this year we tried to raise funds to purchase an island - http://seafort.us/ - SOLD OUT :(
+
+Depending on the level of funding we will purchase island in Panama instead - https://www.nomadbase.world/ 
 
 **NETWORK EFFECT** and **ECONOMY OF THE SCALE**.
 
@@ -33,14 +38,13 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 # Research
 Need help: https://bitcointalk.org/index.php?topic=1924463.0
 
-## Which country: 
+## Which country? 
   * https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
   * Bitnation
   * Liberland: https://www.facebook.com/permalink.php?story_fbid=1860338954290392&id=100009429163339
   * E-Estonia: https://twitter.com/stefek99/status/870629709398323201
-  * Hong Kong / Singapore *(stable financial system)*
+  * Hong Kong / Singapore *(stable financial system outside EU)*
   * Switzerland / Liechtenstein
-  * Tender for countries?
 
 ## Smart Contract for ICO
 - https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
@@ -49,11 +53,15 @@ Need help: https://bitcointalk.org/index.php?topic=1924463.0
 - https://blog.wings.ai/a-gnosis-dutch-auction-for-all-in-the-wings-smart-contract-library-92b7b698fa9a
 > Towards a Standard ICO Crowdfunding Smart Contract Library
 
+## Multiple rounds? Soft cap? Hard cap?
+- http://www.coindesk.com/coindesk-research-ico-interest-grows-funding-nears-50-blockchain-venture-capital/
+
 ## Ethereum
 * https://www.ethereum.org/token
 * https://www.ethereum.org/crowdsale
 * https://www.ethereum.org/dao
 * https://github.com/ethereum/EIPs/issues/20
+* https://theethereum.wiki/w/index.php/ERC20_Token_Standard
 
 > And now you have your own crypto token! Tokens by themselves can be useful as value exchange on local communities, ways to keep track of worked hours or other loyalty programs. But can we make a currency have an intrinsic value by making it useful?
 
