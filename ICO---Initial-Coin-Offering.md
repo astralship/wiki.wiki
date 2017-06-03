@@ -21,6 +21,7 @@ _(it is possible that content of this wiki - complete, uncensored, transparent b
 3. We are thinking about acquiring another large building - very affordable price - not linking to avoid conflict of interest.
 
 4. `Offers in Excess of £150,000` - http://www.rightmove.co.uk/property-for-sale/property-58079374.html
+
 ![Imgur](http://i.imgur.com/60IM0lR.png)
 
 Earlier this year we tried to raise funds to purchase an island - http://seafort.us/ - SOLD OUT :(
