@@ -2,15 +2,27 @@
 
 # Kickstarter or ICO?
 
-We are getting ready for [kickstarter](https://astralship.org/kickstarter).
+In January we decided to launch on [Kickstarter](https://astralship.org/kickstarter). In March we agreed on the date - 4th July - Independence Day - manifesting freedom and independence.
 
-We are considering ICO as a viable alternative - see [jobs](https://astralship.org/jobs) and [membership](https://astralship.org/membership) - innovative people in the crypto space are our target audience...
+Now, we are seriously considering *(leaning towards)* ICO as a viable alternative - innovative, forward-thinking people in the crypto space are our target audience - they are exactly type of contributors we would like to attract to our project.
 
-Evaluating all the options now.
+# Whitepaper
+
+Work in progress: https://docs.google.com/document/d/1UL1e21W6xNhXazVWn6gZHNO310MJa5c-ZXOTzLJPOU0/edit#
+
+_(it is possible that content of this wiki - complete, uncensored, transparent braindump is overlapping with the whitepaper)_ 
 
 # Where the money goes?
 
 We own a historical chapel from 1838 that requires capital for refurbishment - see also [stay](https://astralship.org/stay) and [refurbishment](https://astralship.org/refurbishment) - we can get there in stages _(bit by bit)_ or we could raise enough money and use the surplus capital to acquire more real-estate and replicate the model.
+
+We own another chapel - http://www.dailypost.co.uk/news/north-wales-news/historic-caernarfon-chapel-sells-auction-6953093 - that also requires substantial investment.
+
+We are thinking about acquiring another large building - very affordable price - not linking to avoid conflict of interest.
+
+Earlier this year we tried to raise funds to purchase an island - http://seafort.us/ - SOLD OUT - depending on the level of funding we will purchase island in Panama instead - https://www.nomadbase.world/ 
+
+**NETWORK EFFECT** and **ECONOMY OF THE SCALE**.
 
 Contrary to other crypto projects, the capital is invested in tangible real-estate, something that will preserve long-lasting value. 
 
@@ -19,23 +31,25 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 ![astralship VR](http://astralship.org/media/astralship-2.jpg)
 
 # Research
+Need help: https://bitcointalk.org/index.php?topic=1924463.0
 
-* Multi-sig wallet: https://blog.gnosis.pm/release-of-new-multisig-wallet-59b6811f7edc
-  - Very well thought of: https://github.com/aragon/multisigs/blob/master/community.md
-* Cold storage
-
-### Bitcoin Talk
-* My question: https://bitcointalk.org/index.php?topic=1924463.0
-* Which country: https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
+## Which country: 
+  * https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
   * Bitnation
-  * Liberland
-  * E-Estonia
+  * Liberland: https://www.facebook.com/permalink.php?story_fbid=1860338954290392&id=100009429163339
+  * E-Estonia: https://twitter.com/stefek99/status/870629709398323201
   * Hong Kong / Singapore *(stable financial system)*
   * Switzerland / Liechtenstein
   * Tender for countries?
-* Do your own research: https://bitcointalk.org/index.php?topic=1923939.msg19087583#msg19087583 _(great post)_
 
-### Ethereum
+## Smart Contract for ICO
+- https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
+- https://github.com/sonm-io/presale-token
+- https://github.com/ConsenSys/Tokens/issues/51 - just checking
+- https://blog.wings.ai/a-gnosis-dutch-auction-for-all-in-the-wings-smart-contract-library-92b7b698fa9a
+> Towards a Standard ICO Crowdfunding Smart Contract Library
+
+## Ethereum
 * https://www.ethereum.org/token
 * https://www.ethereum.org/crowdsale
 * https://www.ethereum.org/dao
@@ -45,10 +59,23 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 
 > You can use, for instance, the tokens to represent a share in a company or you can use a central committee to vote on when to issue new coins to control inflation. You can also use them to raise money for a cause, via a crowdsale. What will you build next?
 
-* ConsenSys contracts: https://github.com/ConsenSys/Tokens/tree/master/Token_Contracts/contracts
+## Existing platforms
+- https://alpha.wings.ai
+- https://wavesplatform.com/
+  - https://cointelegraph.com/quiz/waves
+- iconomi
+  - https://medium.com/iconominet/introducing-cofound-it-the-future-of-icos-14bc1859393d
+  - https://cofound.it/en/ - crowdsaling own platform...
+- colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
+  - seems too early, limited in the functionality, generally promising, like the concept
+- https://aragon.one/
+  - https://alpha.aragon.one
+  - https://blog.aragon.one/the-aragon-token-sale-the-numbers-12d03c8b97d3
+  - https://medium.com/blockchannel/a-look-at-the-aragon-ico-investment-distribution-a78f601229d8
+  - https://blog.aragon.one/aragon-network-token-sale-terms-8998f63a3429 - worrying about raising too much:
+  > But since we don’t want another The DAO scenario to happen, a security cap is a must.
 
-### Lists
-
+## Lists
 - https://www.smithandcrown.com/icos/
 - https://medium.com/@ico_dna
 - https://cyber.fund/radar
@@ -62,7 +89,88 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 - https://cointelegraph.com/ico-calendar
 - https://urbancrypto.com/upcoming-icos/
 
-### Recent, notable examples
+## Potential partners
+- https://tokenmarket.net/ico-professional-services
+- https://argongroup.com/
+- https://www.bitcoinsuisse.ch/ico
+- https://coinfund.io/
+- https://www.cryptodex.io/
+- http://icopromo.com/
+- http://www.coinfabrik.com/
+- http://ico.cointelegraph.com/
+- https://github.com/weifund
+> A decentralized, open-source, crowdfunding platform built on Ethereum.
+
+## Various tools (not only ICO)
+- http://coincap.io/#/coin/BTC
+- https://shapeshift.io
+- https://bravenewcoin.com/bitcoin#Trading-Pairs
+- https://www.coinigy.com/
+- BIP39 wordlist seed phrase: https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md
+- https://github.com/bokkypoobah/TokenTrader - token exchange on ethereum
+- Multi-sig wallet: https://blog.gnosis.pm/release-of-new-multisig-wallet-59b6811f7edc
+  - Very well thought of: https://github.com/aragon/multisigs/blob/master/community.md
+
+## Wallets
+- https://coinomi.com/
+- https://jaxx.io/
+
+## Youtube channels
+- WorldCryptoNetwork
+- ToneVays
+- https://www.youtube.com/channel/UC4gOL3aNl67bIU7U9QVrYJw
+
+## Reading
+
+- https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
+- https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
+- http://www.coindesk.com/appcoin-law-part-1-icos-the-right-way/
+> Appcoin developers should consider building tokens with true consumptive value. An appcoin has consumptive value because it can be consumed and put to real use with a decentralized product. 
+- http://www.coindesk.com/consensus-2017-advice-from-a-lawyer-to-icos-dont-be-stupid/
+> But even if regulators have held back so far, other legal experts think that more regulatory action could be around the corner. Grinberg, for one, argued that catastrophe might ultimately be what piques the action of regulators.
+
+- https://blog.wings.ai/a-gnosis-dutch-auction-for-all-in-the-wings-smart-contract-library-92b7b698fa9a
+- https://blockgeeks.com/how-not-to-be-scammed-by-a-initial-coin-offering/
+
+> Waves Platform. Despite accumulating nearly twenty million USD during the ICO there’s still no such thing as Waves Platform
+
+- https://www.facebook.com/bretawarshawsky/posts/10212677606444847
+
+> In other words, you are the early adopters, the investors, who will own these coins when people buy your products and services with them. You are intending that 1K of your products and services and together, as a community, we will all be able to create a Coin that becomes the currency of a Gift Civilization. We will create a currency that continues to rise in value and a currency that reflects our values, intentions and visions for the world.
+> This will include the festival communities, tech communities, new paradigm business communities, gift economy communities, etc - an that's just the beginning.
+
+- http://www.economist.com/news/finance-and-economics/21721425-it-may-also-spawn-valuable-innovations-market-initial-coin-offerings
+
+> The market in Initial Coin Offerings risks becoming a bubble
+
+- https://blockgeeks.com/guides/what-is-an-initial-coin-offering/ - more great links at the bottom
+
+- World Crypto Network: https://youtu.be/AGQ-FYCQqMc?t=17m30s
+
+> The ICO thing obviously is going to ridiculous point now
+
+- https://youtu.be/wwht2ExwNRE?t=20m33s
+
+> Everyone is creating their ICO
+
+- Do your own research: https://bitcointalk.org/index.php?topic=1923939.msg19087583#msg19087583 _(great post)_
+
+- https://www.bloomberg.com/view/articles/2017-06-01/this-blockchain-bubble-might-be-a-good-thing
+
+> This crowdfunding model is similar to Kickstarter, with the added benefit of immediate liquidity and global access. Andreessen-Horowitz partner Balaji Srinivasan calls token sales “Kickstarter on Steroids.” Given all the recent hype, they look more like Kickstarter on crack.
+
+> Beyond gambling and speculation, there aren’t many popular uses for digital currency right now. A recent token offering called PonzICO promises to apply the proceeds towards buying the founder a Tesla. Token holders get nothing more than the right to vote on the color of the car, and somehow even that project collected nearly $3,000.
+
+- https://hackernoon.com/dear-sec-icos-tokens-are-killing-innovation-2f8d287f88c3
+
+> There are no regulations, constraints, or pretense of investor guarantees on ICO offerings
+
+- BitcoinTalk forum, Reddit
+  - https://www.reddit.com/r/icocrypto/
+  - https://www.reddit.com/r/ethtrader/
+  - https://www.reddit.com/r/ethereum/
+
+# Recent, notable examples
 
 **Brave** - http://www.coindesk.com/35-million-30-seconds-token-sale-internet-browser-brave-sells/ 
 
@@ -92,100 +200,3 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 **Bancor** - Going to the moon.
 
 **https://chronobank.io/**
-
-### Existing platforms
-- https://alpha.wings.ai
-- https://wavesplatform.com/
-  - https://cointelegraph.com/quiz/waves
-- iconomi
-  - https://medium.com/iconominet/introducing-cofound-it-the-future-of-icos-14bc1859393d
-  - https://cofound.it/en/ - crowdsaling own platform...
-- colony.io BETA: https://twitter.com/liamkurmos/status/857303414765735941
-  - seems too early, limited in the functionality, generally promising, like the concept
-- https://aragon.one/
-  - https://alpha.aragon.one
-  - https://blog.aragon.one/the-aragon-token-sale-the-numbers-12d03c8b97d3
-  - https://medium.com/blockchannel/a-look-at-the-aragon-ico-investment-distribution-a78f601229d8
-  - https://blog.aragon.one/aragon-network-token-sale-terms-8998f63a3429 - worrying about raising too much:
-  > But since we don’t want another The DAO scenario to happen, a security cap is a must.
- 
-### Potential partners
-- https://tokenmarket.net/ico-professional-services
-- https://argongroup.com/
-- https://www.bitcoinsuisse.ch/
-- https://coinfund.io/
-- https://www.cryptodex.io/
-- http://icopromo.com/
-- http://www.coinfabrik.com/
-- http://ico.cointelegraph.com/
-- https://github.com/weifund
-> A decentralized, open-source, crowdfunding platform built on Ethereum.
-
-### Various tools (not only ICO)
-- http://coincap.io/#/coin/BTC
-- https://shapeshift.io
-- https://bravenewcoin.com/bitcoin#Trading-Pairs
-- https://www.coinigy.com/
-- BIP39 wordlist seed phrase: https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md
-- https://github.com/bokkypoobah/TokenTrader - token exchange on ethereum
-
-## Legal
-- https://www.bitcoinsuisse.ch/ico/
-- http://www.coindesk.com/appcoin-law-part-1-icos-the-right-way/
-
-## Wallets
-- https://coinomi.com/
-- https://jaxx.io/
-
-## Youtube channels
-- WorldCryptoNetwork
-- ToneVays
-- https://www.youtube.com/channel/UC4gOL3aNl67bIU7U9QVrYJw
-
-## Reading
-
-- https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
-- https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
-- https://blog.wings.ai/a-gnosis-dutch-auction-for-all-in-the-wings-smart-contract-library-92b7b698fa9a
-- https://blockgeeks.com/how-not-to-be-scammed-by-a-initial-coin-offering/
-
-> Waves Platform. Despite accumulating nearly twenty million USD during the ICO there’s still no such thing as Waves Platform
-
-- https://www.facebook.com/bretawarshawsky/posts/10212677606444847
-
-> In other words, you are the early adopters, the investors, who will own these coins when people buy your products and services with them. You are intending that 1K of your products and services and together, as a community, we will all be able to create a Coin that becomes the currency of a Gift Civilization. We will create a currency that continues to rise in value and a currency that reflects our values, intentions and visions for the world.
-> This will include the festival communities, tech communities, new paradigm business communities, gift economy communities, etc - an that's just the beginning.
-
-- http://www.economist.com/news/finance-and-economics/21721425-it-may-also-spawn-valuable-innovations-market-initial-coin-offerings
-
-> The market in Initial Coin Offerings risks becoming a bubble
-
-- https://blockgeeks.com/guides/what-is-an-initial-coin-offering/ - more great links at the bottom
-
-- World Crypto Network: https://youtu.be/AGQ-FYCQqMc?t=17m30s
-
-> The ICO thing obviously is going to ridiculous point now
-
-- https://youtu.be/wwht2ExwNRE?t=20m33s
-
-> Everyone is creating their ICO
-
-*REALITY CHECK* - we observe it clearly - we were getting ready for [kickstarter](https://astralship.org/kickstarter) since January - it's the energy surrounding the space that tell us to ride the wave...
-
-- BitcoinTalk forum, Reddit
-  - https://www.reddit.com/r/icocrypto/
-
-- https://www.bloomberg.com/view/articles/2017-06-01/this-blockchain-bubble-might-be-a-good-thing
-
-> This crowdfunding model is similar to Kickstarter, with the added benefit of immediate liquidity and global access. Andreessen-Horowitz partner Balaji Srinivasan calls token sales “Kickstarter on Steroids.” Given all the recent hype, they look more like Kickstarter on crack.
-
-> Beyond gambling and speculation, there aren’t many popular uses for digital currency right now. A recent token offering called PonzICO promises to apply the proceeds towards buying the founder a Tesla. Token holders get nothing more than the right to vote on the color of the car, and somehow even that project collected nearly $3,000.
-
-- https://hackernoon.com/dear-sec-icos-tokens-are-killing-innovation-2f8d287f88c3
-
-> There are no regulations, constraints, or pretense of investor guarantees on ICO offerings
-
-
-# Smart Contract for ICO
-
-- https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
