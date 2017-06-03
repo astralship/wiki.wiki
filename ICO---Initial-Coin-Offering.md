@@ -31,6 +31,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
   * Liberland
   * E-Estonia
   * Hong Kong / Singapore *(stable financial system)*
+  * Switzerland / Liechtenstein
+  * Tender for countries?
 * Do your own research: https://bitcointalk.org/index.php?topic=1923939.msg19087583#msg19087583 _(great post)_
 
 ### Ethereum
@@ -42,6 +44,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 > And now you have your own crypto token! Tokens by themselves can be useful as value exchange on local communities, ways to keep track of worked hours or other loyalty programs. But can we make a currency have an intrinsic value by making it useful?
 
 > You can use, for instance, the tokens to represent a share in a company or you can use a central committee to vote on when to issue new coins to control inflation. You can also use them to raise money for a cause, via a crowdsale. What will you build next?
+
+* ConsenSys contracts: https://github.com/ConsenSys/Tokens/tree/master/Token_Contracts/contracts
 
 ### Lists
 
