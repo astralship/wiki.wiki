@@ -41,11 +41,17 @@ Need help: https://bitcointalk.org/index.php?topic=1924463.0
 
 ## Which country? 
   * https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
-  * Bitnation
+  * Bitnation / Aragon 
   * Liberland: https://www.facebook.com/permalink.php?story_fbid=1860338954290392&id=100009429163339
   * E-Estonia: https://twitter.com/stefek99/status/870629709398323201
   * Hong Kong / Singapore *(stable financial system outside EU)*
   * Switzerland / Liechtenstein
+  * posted a job here - https://moneo.io/job/158-ico-legal-accounting-need-help-with-incorporation-country-jurisdiction - via https://www.meetup.com/coinscrum/events/239999231/
+
+## Legal
+  * April 2014: https://www.fca.org.uk/publication/policy/ps14-04.pdf
+  * February 2015 review: https://www.fca.org.uk/publication/thematic-reviews/crowdfunding-review.pdf
+  * A Securities Law Framework for Blockchain Tokens: https://www.coinbase.com/legal/securities-law-framework.pdf
 
 ## Smart Contract for ICO
 - https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
