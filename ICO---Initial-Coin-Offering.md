@@ -42,18 +42,24 @@ Need help: https://bitcointalk.org/index.php?topic=1924463.0
 Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-incorporation-country-jurisdiction
 
 ## Which country? 
-  * https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
+  * no country at all
   * Bitnation / Aragon 
+  * https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
   * Liberland: https://www.facebook.com/permalink.php?story_fbid=1860338954290392&id=100009429163339
   * E-Estonia: https://twitter.com/stefek99/status/870629709398323201
   * Hong Kong / Singapore *(stable financial system outside EU)*
-  * Switzerland / Liechtenstein
-  * posted a job here - https://moneo.io/job/158-ico-legal-accounting-need-help-with-incorporation-country-jurisdiction - via https://www.meetup.com/coinscrum/events/239999231/
+  * Switzerland / Liechtenstein 
 
 ## Legal
   * April 2014: https://www.fca.org.uk/publication/policy/ps14-04.pdf
   * February 2015 review: https://www.fca.org.uk/publication/thematic-reviews/crowdfunding-review.pdf
-  * A Securities Law Framework for Blockchain Tokens: https://www.coinbase.com/legal/securities-law-framework.pdf
+  * **EPIC** - A Securities Law Framework for Blockchain Tokens - https://www.coinbase.com/legal/securities-law-framework.pdf - and even more great links:
+     * https://startupboy.com/2014/03/09/the-bitcoin-model-for-crowdfunding/
+     * https://coincenter.org/entry/framework-for-securities-regulation-of-cryptocurrencies - https://coincenter.org/wp-content/uploads/2016/01/SECFramework2.5.pdf
+     * https://blog.gdax.com/how-to-raise-money-on-a-blockchain-with-a-token-510562c9cdfa
+     * http://www.coindesk.com/appcoin-law-part-1-icos-the-right-way/
+     * https://medium.com/@ntmoney/discussing-cryptotoken-best-practices-5ff4b9184933
+     * http://startupmanagement.org/2015/02/15/best-practices-in-transparency-and-reporting-for-cryptocurrency-crowdsales/
 
 ## Smart Contract for ICO
 - https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
@@ -141,7 +147,6 @@ Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-inc
 
 - https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
 - https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
-- http://www.coindesk.com/appcoin-law-part-1-icos-the-right-way/
 > Appcoin developers should consider building tokens with true consumptive value. An appcoin has consumptive value because it can be consumed and put to real use with a decentralized product. 
 - http://www.coindesk.com/consensus-2017-advice-from-a-lawyer-to-icos-dont-be-stupid/
 > But even if regulators have held back so far, other legal experts think that more regulatory action could be around the corner. Grinberg, for one, argued that catastrophe might ultimately be what piques the action of regulators.
