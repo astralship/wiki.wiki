@@ -39,6 +39,8 @@ _(as opposed to bubble'y FOMO pump and dump premided shitcoin scam territory)_
 # Research
 Need help: https://bitcointalk.org/index.php?topic=1924463.0
 
+Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-incorporation-country-jurisdiction
+
 ## Which country? 
   * https://law.stackexchange.com/questions/19095/which-jurisdiction-has-the-most-user-friendly-laws-for-fundraising-via-kickstart
   * Bitnation / Aragon 
