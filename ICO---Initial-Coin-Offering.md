@@ -180,6 +180,10 @@ Need help: https://bitcointalk.org/index.php?topic=1924463.0
 
 > There are no regulations, constraints, or pretense of investor guarantees on ICO offerings
 
+- https://twitter.com/0xProject/status/870716997029384192
+
+> Want to launch a blockchain token? @AdamDraper and @willwarren89 discuss the process on the @BoostVC podcast
+
 - BitcoinTalk forum, Reddit
   - https://www.reddit.com/r/icocrypto/
   - https://www.reddit.com/r/ethtrader/
