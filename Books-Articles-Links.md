@@ -88,3 +88,4 @@ http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-wa
 - What are some good technology blogs to follow: https://news.ycombinator.com/item?id=13849430
 - Developers with kids, how do you skill up: https://news.ycombinator.com/item?id=13816627
 - Moving from IT to something unrelated: https://news.ycombinator.com/item?id=14390426
+- Successful 1 man businesses: https://news.ycombinator.com/item?id=14437921
