@@ -191,6 +191,10 @@ Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-inc
 
 > Want to launch a blockchain token? @AdamDraper and @willwarren89 discuss the process on the @BoostVC podcast
 
+- https://thecontrol.co/cryptoeconomics-101-e5c883e9a8ff
+
+> Today, there are probably less than 100 people in the world who are experts in cryptoeconomics.
+
 - BitcoinTalk forum, Reddit
   - https://www.reddit.com/r/icocrypto/
   - https://www.reddit.com/r/ethtrader/
