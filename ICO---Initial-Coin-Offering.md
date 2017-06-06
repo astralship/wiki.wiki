@@ -8,11 +8,7 @@ Now, we are seriously considering *(leaning towards)* ICO as a viable alternativ
 
 ## Are we suitable for ICO?
 
-This of slock.it - creators of orignal DAO *(that was hacked and lead to Ethereum hard fork)*
-
-> apartments become fully automated, smart objects can be rented on demand
-
-Consulting knowledgeable people in the space:
+Consulting knowledgeable people in the space, there are some valid concerns:
 
 **Ramesh:**
 >  I’m not sure an ICO is going to be suitable for you since your offering doesn’t really have anything to do with blockchains.
@@ -21,6 +17,12 @@ Consulting knowledgeable people in the space:
 
 **Ransu:**
 > This is more of equity crowdfunding than ICO so at this time we cannot help you as we are fully focusing on blockchain and technology companies. 
+
+---
+
+Think of slock.it - creators of orignal DAO *(that was hacked and lead to Ethereum hard fork)*
+
+> apartments become fully automated, smart objects can be rented on demand
 
 Currently we have 2 buildings - we can operate at much larger scale by licensing our technology, software, know-how, processes... See [investment](https://astralship.org/investment) section on our website to see our global reach strategy.
 
