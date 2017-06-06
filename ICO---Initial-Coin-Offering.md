@@ -6,6 +6,24 @@ In January we decided to launch on [Kickstarter](https://astralship.org/kickstar
 
 Now, we are seriously considering *(leaning towards)* ICO as a viable alternative - innovative, forward-thinking people in the crypto space are our target audience - they are exactly type of contributors we would like to attract to our project.
 
+## Are we suitable for ICO?
+
+This of slock.it - creators of orignal DAO *(that was hacked and lead to Ethereum hard fork)*
+
+> apartments become fully automated, smart objects can be rented on demand
+
+Consulting knowledgeable people in the space:
+
+**Ramesh:**
+>  I’m not sure an ICO is going to be suitable for you since your offering doesn’t really have anything to do with blockchains.
+
+> If you’re going to do an ICO and distribute a token then the token must have some sort of utility in your platform (e.g. you can use it to pay for things). Since you’re really just raising funding for what’s effectively an accommodation in a very specific geographical location I don’t see how it can be cast as a blockchain-based project that has global reach.
+
+**Ransu:**
+> This is more of equity crowdfunding than ICO so at this time we cannot help you as we are fully focusing on blockchain and technology companies. 
+
+Currently we have 2 buildings - we can operate at much larger scale by licensing our technology, software, know-how, processes... See [investment](https://astralship.org/investment) section on our website to see our global reach strategy.
+
 # Whitepaper
 
 Work in progress: https://docs.google.com/document/d/1UL1e21W6xNhXazVWn6gZHNO310MJa5c-ZXOTzLJPOU0/edit#
