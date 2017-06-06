@@ -67,6 +67,8 @@ Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-inc
 - https://github.com/ConsenSys/Tokens/issues/51 - just checking
 - https://blog.wings.ai/a-gnosis-dutch-auction-for-all-in-the-wings-smart-contract-library-92b7b698fa9a
 > Towards a Standard ICO Crowdfunding Smart Contract Library
+- https://github.com/Giveth/minime
+>  allows for token cloning (forking), which will be useful for many future use-cases.
 
 ## Multiple rounds? Soft cap? Hard cap?
 - http://www.coindesk.com/coindesk-research-ico-interest-grows-funding-nears-50-blockchain-venture-capital/
