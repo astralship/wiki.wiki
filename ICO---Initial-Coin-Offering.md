@@ -151,6 +151,7 @@ Low hashing power - subject to 51% attack?
 - http://ico.cointelegraph.com/
 - https://github.com/weifund
 > A decentralized, open-source, crowdfunding platform built on Ethereum.
+- https://cryptonomos.com
 
 ## Various tools (not only ICO)
 - http://coincap.io/#/coin/BTC
