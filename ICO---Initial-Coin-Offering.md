@@ -80,6 +80,7 @@ Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-inc
      * http://www.coindesk.com/appcoin-law-part-1-icos-the-right-way/
      * https://medium.com/@ntmoney/discussing-cryptotoken-best-practices-5ff4b9184933
      * http://startupmanagement.org/2015/02/15/best-practices-in-transparency-and-reporting-for-cryptocurrency-crowdsales/
+ * **June 6, 2017**: https://www.linkedin.com/pulse/ico-whitepaper-stephen-palley
 
 ## Smart Contract for ICO
 - https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
