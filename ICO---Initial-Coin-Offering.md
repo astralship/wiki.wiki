@@ -218,6 +218,8 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 - Do your own research: https://bitcointalk.org/index.php?topic=1923939.msg19087583#msg19087583 _(great post)_
 
+- Do your own research - altcoins: https://www.investitin.com/cryptocurrency-altcoin-investing/
+
 - https://www.bloomberg.com/view/articles/2017-06-01/this-blockchain-bubble-might-be-a-good-thing
 
 > This crowdfunding model is similar to Kickstarter, with the added benefit of immediate liquidity and global access. Andreessen-Horowitz partner Balaji Srinivasan calls token sales “Kickstarter on Steroids.” Given all the recent hype, they look more like Kickstarter on crack.
