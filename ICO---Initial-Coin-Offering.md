@@ -165,6 +165,7 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
    - https://www.crypto-financing.com/
 
 ## Various tools (not only ICO)
+- coinmarketcap.com
 - http://coincap.io/#/coin/BTC
 - https://shapeshift.io
 - https://bravenewcoin.com/bitcoin#Trading-Pairs
