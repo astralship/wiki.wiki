@@ -239,6 +239,12 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 > Today, there are probably less than 100 people in the world who are experts in cryptoeconomics.
 
+- https://medium.com/zeppelin-blog/the-4-stages-of-a-token-sale-cc88fbe1717a
+
+> Token sales have emerged as a fundraising alternative to traditional venture capital. To this day, $380+ million have been raised through public token sales — 60% of which occurred in the past 2 months.
+    - https://blog.coinfund.io/toward-more-equitable-token-sale-structures-a71db12c8aff
+
+
 - BitcoinTalk forum, Reddit
   - https://www.reddit.com/r/icocrypto/
   - https://www.reddit.com/r/ethtrader/
