@@ -109,8 +109,15 @@ Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-inc
 ## "Own" implemntation
 - https://cryptonotestarter.org/inner.html
 - http://mapofcoins.com/
+- http://bytemaster.github.io/article/2016/03/27/How-to-Launch-a-Crypto-Currency-Legally-while-Raising-Funds/
+- https://news.bitcoin.com/creating-altcoins-easy-maintaining-not/
 
-Low hashing power - subject to 51% attack?
+Low hashing power - subject to 51% attack - someone could do hostile takeover - need better `PoW` `PoS` `Proof of selfie` algorithm
+
+- https://en.bitcoin.it/wiki/Double-spending
+- https://www.cryptocoinsnews.com/4-lines-defence-51-attack/
+- ReddCoin case study: https://www.reddit.com/r/reddCoin/comments/25qgv9/case_study_51_attack_and_double_spending/
+
 
 ## Existing platforms
 - https://alpha.wings.ai
@@ -154,12 +161,15 @@ Low hashing power - subject to 51% attack?
 - https://github.com/weifund
 > A decentralized, open-source, crowdfunding platform built on Ethereum.
 - https://cryptonomos.com
+- http://www.cryptoalchemy.com
+   - https://www.crypto-financing.com/
 
 ## Various tools (not only ICO)
 - http://coincap.io/#/coin/BTC
 - https://shapeshift.io
 - https://bravenewcoin.com/bitcoin#Trading-Pairs
 - https://www.coinigy.com/
+- https://coindata.io/about
 - BIP39 wordlist seed phrase: https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md
 - https://github.com/bokkypoobah/TokenTrader - token exchange on ethereum
 - Multi-sig wallet: https://blog.gnosis.pm/release-of-new-multisig-wallet-59b6811f7edc
