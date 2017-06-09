@@ -173,17 +173,20 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 - https://coindata.io/about
 - BIP39 wordlist seed phrase: https://github.com/bitcoin/bips/blob/master/bip-0039/bip-0039-wordlists.md
 - https://github.com/bokkypoobah/TokenTrader - token exchange on ethereum
-- Multi-sig wallet: https://blog.gnosis.pm/release-of-new-multisig-wallet-59b6811f7edc
-  - Very well thought of: https://github.com/aragon/multisigs/blob/master/community.md
+- https://icostats.com/vs-eth
+- https://steemwhales.com/ned
 
 ## Wallets
 - https://coinomi.com/
 - https://jaxx.io/
+- Multi-sig wallet: https://blog.gnosis.pm/release-of-new-multisig-wallet-59b6811f7edc
+  - Very well thought of: https://github.com/aragon/multisigs/blob/master/community.md
 
 ## Youtube channels
 - WorldCryptoNetwork
 - ToneVays
-- https://www.youtube.com/channel/UC4gOL3aNl67bIU7U9QVrYJw
+- CryptoCurrency Analysis: Helping You To Profit: https://www.youtube.com/channel/UC4gOL3aNl67bIU7U9QVrYJw
+- https://steemit.com/cryptocurrency/@sashadaygame/i-think-i-may-need-some-help-i-m-addicted-to-crypto-s-and-i-just-started-a-crypto-youtube-channel#@dreamiely/re-sashadaygame-i-think-i-may-need-some-help-i-m-addicted-to-crypto-s-and-i-just-started-a-crypto-youtube-channel-20170609t174744134z
 
 ## Reading
 
