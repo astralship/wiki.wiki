@@ -250,6 +250,11 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
   - https://www.reddit.com/r/ethtrader/
   - https://www.reddit.com/r/ethereum/
 
+- Bitmex newsletter: http://mailchi.mp/bitmex/crypto-trader-digest-1307649?e=0ddd0fb121
+
+> While I believe the majority of ICO issues are worth close to zero, I do not dismiss the importance of this new mode of financing. In fact, I like many, believe the ICO phenomenon is part and parcel of the move to democratise financial services.
+
+
 # Recent, notable examples
 
 **Bancor**
