@@ -294,3 +294,9 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 - I should have at least tried: https://twitter.com/stefek99/status/870678368336830465
 
 **https://chronobank.io/**
+
+# Listing on exchanges
+
+It will happen automatically. They get commission from each trade and deposit - it's their job to add trading pairs.
+
+* https://www.reddit.com/r/hitbtc/comments/69fc9m/its_easier_than_ever_to_list_your_own_coin_on/
