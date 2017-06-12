@@ -247,6 +247,7 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 > Token sales have emerged as a fundraising alternative to traditional venture capital. To this day, $380+ million have been raised through public token sales — 60% of which occurred in the past 2 months.
     - https://blog.coinfund.io/toward-more-equitable-token-sale-structures-a71db12c8aff
 
+> World Crypto Network @SimonDixonTwitt: https://youtu.be/fXxW5wyeGrk?t=1h27m20s
 
 - BitcoinTalk forum, Reddit
   - https://www.reddit.com/r/icocrypto/
