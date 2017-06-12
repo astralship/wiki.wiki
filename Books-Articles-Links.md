@@ -90,3 +90,8 @@ http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-wa
 - Developers with kids, how do you skill up: https://news.ycombinator.com/item?id=13816627
 - Moving from IT to something unrelated: https://news.ycombinator.com/item?id=14390426
 - Successful 1 man businesses: https://news.ycombinator.com/item?id=14437921
+- Bitstamp
+  - password with capital `I`
+  - password too old
+  - logged out after changing password
+  - redirected to password change
