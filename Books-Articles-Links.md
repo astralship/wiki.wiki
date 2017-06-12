@@ -82,6 +82,7 @@ http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-wa
 - Buddhist monk vs. hackerspace: https://news.ycombinator.com/item?id=13688004
 - What was your best passive income in 2016? https://news.ycombinator.com/item?id=13150785
 > Being a developer in a large corporation.
+- https://www.designernews.co/stories/84443-redditors-design-worst-volume-sliders-possible
 
 # MISC Random Rants Uncategorised
 - https://www.bloomberg.com/view/articles/2017-03-10/performance-reviews-and-bank-historians
