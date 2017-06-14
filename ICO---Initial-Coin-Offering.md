@@ -210,6 +210,10 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 > The market in Initial Coin Offerings risks becoming a bubble
 
+- http://www.reuters.com/article/bc-finreg-bitcoin-ico-idUSKBN1942HF
+
+> REGULATION...
+
 - https://blockgeeks.com/guides/what-is-an-initial-coin-offering/ - more great links at the bottom
 
 - World Crypto Network: https://youtu.be/AGQ-FYCQqMc?t=17m30s
