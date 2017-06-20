@@ -262,6 +262,8 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 > While I believe the majority of ICO issues are worth close to zero, I do not dismiss the importance of this new mode of financing. In fact, I like many, believe the ICO phenomenon is part and parcel of the move to democratise financial services.
 
+- Global Cryptocurrency Benchmarking Study: https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/global-cryptocurrency/#.WUetDxOGORu
+
 
 # Recent, notable examples
 
