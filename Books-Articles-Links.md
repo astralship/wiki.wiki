@@ -77,6 +77,9 @@ http://edition.cnn.com/2016/03/23/politics/john-ehrlichman-richard-nixon-drug-wa
 # Flow Productivity
 
 - https://news.ycombinator.com/item?id=14386394 - How do I switch from being a passive consumer to an active producer?
+- https://news.ycombinator.com/item?id=14656945 - Is it unethical for me to not tell my employer I've automated my job?
+
+> Butt-in-the-chair hours are super important culturally and it's been that way for a while. Incentives are screwed up enough we're getting questions like this.
 
 # Fun
 - Buddhist monk vs. hackerspace: https://news.ycombinator.com/item?id=13688004
