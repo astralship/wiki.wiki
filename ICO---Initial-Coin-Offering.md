@@ -267,6 +267,7 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 - 2017-07-06 from Hacker News: https://www.fxempire.com/education/article/ico-initial-coin-offering-work-418446
   - https://news.ycombinator.com/item?id=14688177 - long list of projects that are still alpha...
+  - "It's not even gambling. If you're not the one creating the ico scam, you are flushing money down the toilet."
 
 # Recent, notable examples
 
