@@ -87,6 +87,7 @@ Hiring lawyers: https://moneo.io/job/158-ico-legal-accounting-need-help-with-inc
 - https://www.reddit.com/r/ethereum/comments/6eh7bl/an_idea_i_had_for_a_solution_to_ico_fomo_madness/?st=j3dl75zu&sh=27a452fd
 - https://github.com/sonm-io/presale-token
 - https://github.com/ConsenSys/Tokens/issues/51 - just checking
+- https://github.com/OpenZeppelin/zeppelin-solidity/tree/master/contracts/crowdsale - *ACTIVE*, probably the best choice
 - https://blog.wings.ai/a-gnosis-dutch-auction-for-all-in-the-wings-smart-contract-library-92b7b698fa9a
 > Towards a Standard ICO Crowdfunding Smart Contract Library
 - https://github.com/Giveth/minime
@@ -264,6 +265,8 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 - Global Cryptocurrency Benchmarking Study: https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/global-cryptocurrency/#.WUetDxOGORu
 
+- 2017-07-06 from Hacker News: https://www.fxempire.com/education/article/ico-initial-coin-offering-work-418446
+  - https://news.ycombinator.com/item?id=14688177 - long list of projects that are still alpha...
 
 # Recent, notable examples
 
