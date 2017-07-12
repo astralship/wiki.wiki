@@ -258,6 +258,7 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
   - https://www.reddit.com/r/icocrypto/
   - https://www.reddit.com/r/ethtrader/
   - https://www.reddit.com/r/ethereum/
+  - https://www.reddit.com/r/CryptoCurrency/
 
 - Bitmex newsletter: http://mailchi.mp/bitmex/crypto-trader-digest-1307649?e=0ddd0fb121
 
