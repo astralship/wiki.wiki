@@ -44,6 +44,12 @@ _(it is possible that content of this wiki - complete, uncensored, transparent b
 
 ![Imgur](http://i.imgur.com/60IM0lR.png)
 
+5. `£150,000 Sold Subject To Contract` - https://www.dafyddhardy.co.uk/property/100278009590?pg=1&s-search=1&s-ttype=0&s-term=Bangor&s-radius=1&s-type=&s-bedmin=&s-bedmax=&s-pricemin=&s-pricemax=&s-lat=53.22739&s-lng=-4.129263000000037
+
+6. Poland - `115 000 zł` - http://www.domiporta.pl/nieruchomosci/sprzedam-inne-izbica-kujawska-540m2/146837481
+
+7. Engedi - http://www.dailypost.co.uk/news/north-wales-news/historic-caernarfon-chapel-sells-auction-6953093 _(we own it)_
+
 Earlier this year we tried to raise funds to purchase an island - http://seafort.us/ - SOLD OUT :(
 
 Depending on the level of funding we will purchase island in Panama instead - https://www.nomadbase.world/ 
