@@ -276,6 +276,8 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
   - https://news.ycombinator.com/item?id=14688177 - long list of projects that are still alpha...
   - "It's not even gambling. If you're not the one creating the ico scam, you are flushing money down the toilet."
 
+- 2017-07-18 massive resource: https://github.com/Scanate/EthList
+
 # Recent, notable examples
 
 **Bancor**
