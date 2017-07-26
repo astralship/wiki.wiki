@@ -221,6 +221,11 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 > REGULATION...
 
+- 2017-07-26 SEC: https://www.sec.gov/news/press-release/2017-131
+  - https://www.sec.gov/litigation/investreport/34-81207.pdf
+  - http://fortune.com/2017/07/25/sec-says-digital-tokens-are-securities-warns-of-fraud/
+  - https://news.ycombinator.com/item?id=14851721
+
 - https://blockgeeks.com/guides/what-is-an-initial-coin-offering/ - more great links at the bottom
 
 - World Crypto Network: https://youtu.be/AGQ-FYCQqMc?t=17m30s
