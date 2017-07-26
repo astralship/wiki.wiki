@@ -219,6 +219,8 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 
 - http://www.reuters.com/article/bc-finreg-bitcoin-ico-idUSKBN1942HF
 
+- 2017-07-26: https://www.bloomberg.com/news/articles/2017-07-25/bankers-ditch-fat-salaries-to-chase-digital-currency-riches
+
 > REGULATION...
 
 - 2017-07-26 SEC: https://www.sec.gov/news/press-release/2017-131
