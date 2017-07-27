@@ -155,6 +155,7 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 - https://www.icoalert.com/
 - https://cointelegraph.com/ico-calendar
 - https://urbancrypto.com/upcoming-icos/
+- list of lists via Waves: https://docs.google.com/spreadsheets/d/18A1ybjDTBCk1NoA8bsRe9JQEC0SKOE5UYPLCOrG_1XI/edit#gid=0
 
 ## Potential partners
 - https://tokenmarket.net/ico-professional-services
@@ -196,7 +197,7 @@ Low hashing power - subject to 51% attack - someone could do hostile takeover - 
 - https://steemit.com/cryptocurrency/@sashadaygame/i-think-i-may-need-some-help-i-m-addicted-to-crypto-s-and-i-just-started-a-crypto-youtube-channel#@dreamiely/re-sashadaygame-i-think-i-may-need-some-help-i-m-addicted-to-crypto-s-and-i-just-started-a-crypto-youtube-channel-20170609t174744134z
 
 ## Reading
-
+- 2017-07-27 https://blog.wavesplatform.com/how-to-run-an-ico-e21b9f8c11d6
 - https://plus.google.com/+EdMacLane/posts/KjU1ttkLzuZ
 - https://cointelegraph.com/explained/how-to-launch-a-successful-ico-explained
 > Appcoin developers should consider building tokens with true consumptive value. An appcoin has consumptive value because it can be consumed and put to real use with a decentralized product. 
